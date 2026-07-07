@@ -7,7 +7,7 @@ Rails.application.routes.draw do
 
   namespace :api do
     namespace :v1 do
-      post '/webhook/orders', to: 'customer_purchases#create', as: 'order_webhook'
+      post "/webhook/orders", to: "customer_purchases#create", as: "order_webhook"
     end
   end
 end
