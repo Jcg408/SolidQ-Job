@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_07_05_162930) do
+ActiveRecord::Schema[8.1].define(version: 2026_07_08_130007) do
   create_table "customers", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.string "customer_token"
@@ -21,6 +21,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_07_05_162930) do
   create_table "purchases", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.integer "customer_id", null: false
+    t.integer "lock_version", default: 0, null: false
     t.integer "price_cents"
     t.string "product_name"
     t.string "sku"
