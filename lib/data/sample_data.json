@@ -1,0 +1,19 @@
+{
+  "order_webhook": {
+    "customer_token": "cust_dev_8841",
+    "items": [
+      {
+        "transactional_id": "tx_item_101",
+        "product_name": "Premium Mechanical Keyboard",
+        "price_cents": 15000,
+        "sku": "KB-MECH-87"
+      },
+      {
+        "transactional_id": "tx_item_102",
+        "product_name": "Ergonomic Desk Mat",
+        "price_cents": 3500,
+        "sku": "MAT-ERG-XL"
+      }
+    ]
+  }
+}
